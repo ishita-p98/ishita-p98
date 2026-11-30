@@ -89,15 +89,6 @@ Portfolio optimization · Rolling out-of-sample backtesting · Mean–variance m
 
 ---
 
-## How I approach modelling
-
-- **Out-of-sample discipline:** avoid look-ahead and distinguish fitted performance from what could have been earned in real time.
-- **Risk-aware interpretation:** look beyond returns to leverage, turnover, tail risk, liquidity and implementation costs.
-- **Transparent assumptions:** document data definitions, modelling choices and limitations rather than presenting estimates without context.
-- **Reproducibility:** keep code, inputs, outputs and validation evidence organized so that the analysis can be inspected and rerun.
-
----
-
 <div align="center">
 
 *Interested in quantitative finance, investment analytics and financial risk modelling.*
